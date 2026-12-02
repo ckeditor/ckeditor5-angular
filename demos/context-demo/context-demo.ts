@@ -1,7 +1,7 @@
 import { Component, ViewChild, type ElementRef } from '@angular/core';
 
 import { AngularEditor } from 'src/editor/editor';
-import { CKEditorComponent } from '../../ckeditor/ckeditor.component';
+import { CKEditorComponent } from 'src/ckeditor/ckeditor.component';
 
 @Component( {
 	selector: 'context-demo',

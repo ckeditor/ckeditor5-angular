@@ -3,7 +3,7 @@ import { NgModule, provideZoneChangeDetection } from '@angular/core';
 import { RouterModule, type Routes } from '@angular/router';
 
 import { AppComponent } from './app.component';
-import { CKEditorModule } from '../ckeditor/ckeditor.module';
+import { CKEditorModule } from 'src/ckeditor/ckeditor.module';
 
 const appRoutes: Routes = [
 	{ path: '', redirectTo: '/simple-usage', pathMatch: 'full' },

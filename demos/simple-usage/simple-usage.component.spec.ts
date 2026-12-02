@@ -4,9 +4,9 @@ import type { DebugElement } from '@angular/core';
 import { By } from '@angular/platform-browser';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { CKEditorModule } from '../../ckeditor/ckeditor.module';
+import { CKEditorModule } from 'src/ckeditor/ckeditor.module';
 import { SimpleUsageComponent } from './simple-usage.component';
-import { CKEditorComponent } from '../../ckeditor/ckeditor.component';
+import { CKEditorComponent } from 'src/ckeditor/ckeditor.component';
 
 describe( 'SimpleUsageComponent', () => {
 	let component: SimpleUsageComponent;

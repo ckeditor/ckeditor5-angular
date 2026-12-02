@@ -123,7 +123,7 @@ pnpm install
 This repository contains the following code:
 
 * `./src/ckeditor` contains the implementation of the `<ckeditor>` component,
-* `./src/app` is a demo application using the component.
+* `./demos` is a demo application using the component.
 
 **Note:** The [npm package](https://www.npmjs.com/package/@ckeditor/ckeditor5-angular) contains a [packaged component](#packaging-the-component) only.
 

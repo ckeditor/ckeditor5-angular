@@ -13,7 +13,8 @@ const ZONE_SETUP = 'src/test-setup-zone.ts';
 const ZONELESS_SETUP = 'src/test-setup-zoneless.ts';
 
 const ALL_TESTS = [
-	'src/**/*.spec.ts'
+	'src/**/*.spec.ts',
+	'demos/**/*.spec.ts'
 ];
 
 const LIBRARY_TESTS = [
@@ -21,7 +22,7 @@ const LIBRARY_TESTS = [
 ];
 
 const INTEGRATION_TESTS = [
-	'src/app/**/*.spec.ts',
+	'demos/**/*.spec.ts',
 	'src/ckeditor/**/*.integration.spec.ts',
 	'src/ckeditor/index.spec.ts'
 ];
@@ -86,9 +87,7 @@ export default defineConfig( {
 			exclude: [
 				'src/**/*.spec.ts',
 				'src/**/*.module.ts',
-				'src/app/**',
 				'src/editor/**',
-				'src/main.ts',
 				'src/test-setup*.ts'
 			],
 			thresholds: {
