@@ -1,4 +1,4 @@
-import { Component, Inject, NgZone } from '@angular/core';
+import { Component, Inject, NgZone, signal } from '@angular/core';
 import { CKEditorError, type Context, type EditorConfig } from 'ckeditor5';
 import { AngularEditor } from 'src/editor/editor';
 
@@ -25,8 +25,10 @@ export class ErrorHandlingDemoComponent {
 	/**
 	 * The editors of the current mode. Switching modes replaces the list, which destroys the components
 	 * that are gone and creates the new ones.
+	 *
+	 * A signal, like `sharedConfig`, because the context mode sets both after an `await`, which zone.js does not track.
 	 */
-	public editors: Array<DemoEditor> = createEditors( 'single' );
+	public readonly editors = signal<Array<DemoEditor>>( createEditors( 'single' ) );
 
 	/**
 	 * Always an object, never `undefined` — the component's `config` input has a default, and binding
@@ -35,7 +37,7 @@ export class ErrorHandlingDemoComponent {
 	 * It carries the context in the context mode, and is filled in only once that context is ready,
 	 * because the editors must not be created before it.
 	 */
-	public sharedConfig: EditorConfig = {};
+	public readonly sharedConfig = signal<EditorConfig>( {} );
 
 	private context?: Context;
 
@@ -56,11 +58,11 @@ export class ErrorHandlingDemoComponent {
 		const generation = ++this.generation;
 
 		this.mode = mode;
-		this.editors = [];
-		this.sharedConfig = {};
+		this.editors.set( [] );
+		this.sharedConfig.set( {} );
 
 		if ( mode !== 'context' ) {
-			this.editors = createEditors( mode );
+			this.editors.set( createEditors( mode ) );
 
 			return;
 		}
@@ -79,8 +81,8 @@ export class ErrorHandlingDemoComponent {
 			this.context = context;
 		}
 
-		this.sharedConfig = { context: this.context };
-		this.editors = createEditors( mode );
+		this.sharedConfig.set( { context: this.context } );
+		this.editors.set( createEditors( mode ) );
 	}
 
 	public onReady( editor: DemoEditor, instance: AngularEditor ): void {

@@ -13,7 +13,6 @@ dist.tgz
 
 # misc
 /.sass-cache
-/.angular
 /connect.lock
 /coverage
 /libpeerconnection.log
@@ -25,7 +24,6 @@ testem.log
 .idea
 .env
 .env.local
-/src/generated/license-key.ts
 
 # e2e
 /test-results

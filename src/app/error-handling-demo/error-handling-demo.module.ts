@@ -1,7 +1,8 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { BrowserModule } from '@angular/platform-browser';
+import { CommonModule } from '@angular/common';
 import { CKEditorModule } from 'src/ckeditor';
+import { CKEditorStylesModule } from '../shared/ckeditor-styles.module';
 import { ErrorHandlingDemoComponent } from './error-handling-demo';
 
 @NgModule( {
@@ -9,8 +10,9 @@ import { ErrorHandlingDemoComponent } from './error-handling-demo';
 		ErrorHandlingDemoComponent
 	],
 	imports: [
-		BrowserModule,
+		CommonModule,
 		CKEditorModule,
+		CKEditorStylesModule,
 		RouterModule.forChild( [
 			{
 				path: '',

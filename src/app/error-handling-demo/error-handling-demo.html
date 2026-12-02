@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/ckeditor5.css">
+<app-ckeditor-styles />
 
 <h2>Error handling demo</h2>
 
@@ -25,7 +25,7 @@
 	<code>Editor.onEditorError()</code> if you need those.
 </p>
 
-<div *ngFor="let editor of editors" class="demo-editor">
+<div *ngFor="let editor of editors()" class="demo-editor">
 	<h3>{{ editor.name }}</h3>
 
 	<div class="test-toolbar">
@@ -35,7 +35,7 @@
 	<ckeditor
 		[data]="editor.data"
 		[editor]="Editor"
-		[config]="sharedConfig"
+		[config]="sharedConfig()"
 		(ready)="onReady( editor, $event )"
 		(error)="onError( editor, $event )"
 	>

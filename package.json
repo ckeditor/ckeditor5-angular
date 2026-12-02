@@ -7,11 +7,11 @@
   "scripts": {
     "nice": "ckeditor5-dev-changelog-create-entry",
     "postinstall": "node ./scripts/postinstall.js",
-    "start": "node ./scripts/start.mjs",
-    "build": "ng build --configuration production",
+    "dev": "vite",
     "test": "vitest run --project zone --project zoneless",
     "test:dev": "vitest --project zone --project zoneless",
     "test:e2e": "playwright test",
+    "test:check:types": "ngc --noEmit -p tsconfig.app.json",
     "test:scripts": "vitest --config ./scripts-tests/vitest.config.mjs --run",
     "coverage": "vitest run --project zone --project zoneless --coverage",
     "lint": "eslint",
@@ -36,7 +36,6 @@
     "@analogjs/vite-plugin-angular": "^2.8.1",
     "@analogjs/vitest-angular": "^2.8.1",
     "@angular/build": "^21.2.28",
-    "@angular/cli": "^21.2.28",
     "@angular/compiler-cli": "^21.2.25",
     "@angular/language-service": "^21.2.25",
     "@ckeditor/ckeditor5-dev-bump-year": "^63.1.1",
@@ -63,6 +62,7 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.32.0",
     "upath": "^2.0.1",
+    "vite": "^8.4.0",
     "vitest": "^5.0.5"
   },
   "engines": {

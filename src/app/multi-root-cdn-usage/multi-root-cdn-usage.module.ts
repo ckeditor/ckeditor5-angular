@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { BrowserModule } from '@angular/platform-browser';
+import { CommonModule } from '@angular/common';
 import { CKEditorModule } from 'src/ckeditor';
 import { MultiRootCdnUsageComponent } from './multi-root-cdn-usage.component';
 
@@ -9,7 +9,7 @@ import { MultiRootCdnUsageComponent } from './multi-root-cdn-usage.component';
 		MultiRootCdnUsageComponent
 	],
 	imports: [
-		BrowserModule,
+		CommonModule,
 		CKEditorModule,
 		RouterModule.forChild( [
 			{

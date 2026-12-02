@@ -1,9 +1,10 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { BrowserModule } from '@angular/platform-browser';
+import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { CKEditorModule } from 'src/ckeditor';
+import { CKEditorStylesModule } from '../shared/ckeditor-styles.module';
 import { DemoReactiveFormComponent } from './demo-reactive-form.component';
 
 @NgModule( {
@@ -13,8 +14,9 @@ import { DemoReactiveFormComponent } from './demo-reactive-form.component';
 	imports: [
 		FormsModule,
 		ReactiveFormsModule,
-		BrowserModule,
+		CommonModule,
 		CKEditorModule,
+		CKEditorStylesModule,
 		RouterModule.forChild( [
 			{
 				path: '',

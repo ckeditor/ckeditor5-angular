@@ -10,27 +10,25 @@
 
 <h3>Classic build</h3>
 
-@if ( styleSheets().length ) {
-	<app-shadow-root-host
-		[mode]="mode()"
-		[styleSheets]="styleSheets()">
-		<ng-template>
-			<ckeditor
-				[data]="editorData"
-				[editor]="Editor"
-				[disabled]="isDisabled()"
-				id="classic-editor"
-				name="classic-editor"
+<app-shadow-root-host
+	[mode]="mode()"
+	[styleSheets]="styleSheets">
+	<ng-template>
+		<ckeditor
+			[data]="editorData"
+			[editor]="Editor"
+			[disabled]="isDisabled()"
+			id="classic-editor"
+			name="classic-editor"
 
-				(ready)="onReady()"
-				(change)="onChange()"
-				(focus)="onFocus()"
-				(error)="onError()"
-				(blur)="onBlur()">
-			</ckeditor>
-		</ng-template>
-	</app-shadow-root-host>
-}
+			(ready)="onReady()"
+			(change)="onChange()"
+			(focus)="onFocus()"
+			(error)="onError()"
+			(blur)="onBlur()">
+		</ckeditor>
+	</ng-template>
+</app-shadow-root-host>
 
 <h4>Component events:</h4>
 <ul>

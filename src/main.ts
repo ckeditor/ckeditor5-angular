@@ -1,15 +1,11 @@
-import { enableProdMode } from '@angular/core';
+import 'zone.js';
+import './styles.css';
+
 import { platformBrowser } from '@angular/platform-browser';
 
 import { AppModule } from './app/app.module';
-import { environment } from './environments/environment';
-import { initializeGlobalLicenseKey } from './license-key';
 
-if ( environment.production ) {
-	enableProdMode();
-}
-
-initializeGlobalLicenseKey();
+window.CKEDITOR_GLOBAL_LICENSE_KEY = import.meta.env.CKEDITOR_LICENSE_KEY || 'GPL';
 
 platformBrowser()
 	.bootstrapModule( AppModule )

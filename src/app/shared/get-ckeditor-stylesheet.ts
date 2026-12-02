@@ -1,20 +1,13 @@
+import { once } from '@ckeditor/ckeditor5-integrations-common';
+import ckeditorStyles from 'ckeditor5/ckeditor5.css?inline';
+
 /**
- * The editor stylesheet, fetched once and shared by every shadow root that adopts it.
+ * Returns the editor styles as a constructed stylesheet, built once and shared by every shadow root that adopts it.
  */
-const CKEDITOR_STYLESHEET_URL = 'assets/ckeditor5.css';
+export const getCKEditorStyleSheet = once( (): CSSStyleSheet => {
+	const styleSheet = new CSSStyleSheet();
 
-let styleSheet: Promise<CSSStyleSheet> | null = null;
-
-export function getCKEditorStyleSheet(): Promise<CSSStyleSheet> {
-	styleSheet ||= fetch( CKEDITOR_STYLESHEET_URL )
-		.then( response => response.text() )
-		.then( css => {
-			const sheet = new CSSStyleSheet();
-
-			sheet.replaceSync( css );
-
-			return sheet;
-		} );
+	styleSheet.replaceSync( ckeditorStyles );
 
 	return styleSheet;
-}
+} );

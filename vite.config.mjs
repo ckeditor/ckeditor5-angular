@@ -84,14 +84,11 @@ export default defineConfig( {
 				'src/**/*.ts'
 			],
 			exclude: [
-				'src/generated/**',
 				'src/**/*.spec.ts',
 				'src/**/*.module.ts',
 				'src/app/**',
 				'src/editor/**',
-				'src/environments/**',
 				'src/main.ts',
-				'src/polyfills.ts',
 				'src/test-setup*.ts'
 			],
 			thresholds: {

@@ -1,4 +1,4 @@
-import { Component, signal, type OnInit } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { AngularEditor } from 'src/editor/editor';
 import { getCKEditorStyleSheet } from '../shared/get-ckeditor-stylesheet';
 
@@ -7,24 +7,20 @@ import { getCKEditorStyleSheet } from '../shared/get-ckeditor-stylesheet';
 	templateUrl: './shadow-dom-usage.component.html',
 	standalone: false
 } )
-export class ShadowDomUsageComponent implements OnInit {
+export class ShadowDomUsageComponent {
 	public readonly Editor = AngularEditor;
 
 	public readonly mode = signal<ShadowRootMode>( 'open' );
 
 	public readonly isDisabled = signal( false );
 
-	public readonly styleSheets = signal<Array<CSSStyleSheet>>( [] );
+	public readonly styleSheets = [ getCKEditorStyleSheet() ];
 
 	public editorData =
 		`<p>This editor lives in a shadow root, and so do its styles.
 Nothing is added to the document head.</p>`;
 
 	public componentEvents: Array<string> = [];
-
-	public ngOnInit(): void {
-		getCKEditorStyleSheet().then( sheet => this.styleSheets.set( [ sheet ] ) );
-	}
 
 	public toggleDisableEditors(): void {
 		this.isDisabled.update( v => !v );

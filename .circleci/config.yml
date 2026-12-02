@@ -102,6 +102,9 @@ jobs:
       - run:
           name: Execute tests for internal scripts
           command: pnpm run test:scripts
+      - run:
+          name: Check the types of the demo app
+          command: pnpm run test:check:types
 
   tests_current:
     docker:

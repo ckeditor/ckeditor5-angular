@@ -5,7 +5,7 @@
 
 import { defineConfig } from '@playwright/test';
 
-const baseURL = 'http://localhost:4200';
+const baseURL = 'http://localhost:5173';
 
 export default defineConfig( {
 	testDir: './e2e',
@@ -16,12 +16,8 @@ export default defineConfig( {
 		channel: 'chrome'
 	},
 	webServer: {
-		command: 'pnpm run start',
+		command: 'pnpm run dev',
 		url: baseURL,
-		reuseExistingServer: !process.env.CI,
-		// Without it, Playwright kills the server with SIGKILL and `scripts/start.mjs` cannot restore `src/generated/license-key.ts`.
-		gracefulShutdown: { signal: 'SIGTERM', timeout: 10_000 },
-		// The first `ng serve` build of the demo app may take a while.
-		timeout: 180_000
+		reuseExistingServer: !process.env.CI
 	}
 } );
