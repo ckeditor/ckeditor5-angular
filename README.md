@@ -123,7 +123,7 @@ pnpm install
 This repository contains the following code:
 
 * `./src/ckeditor` contains the implementation of the `<ckeditor>` component,
-* `./src/app` is a demo application using the component.
+* `./demos` is a demo application using the component.
 
 **Note:** The [npm package](https://www.npmjs.com/package/@ckeditor/ckeditor5-angular) contains a [packaged component](#packaging-the-component) only.
 
@@ -132,13 +132,15 @@ This repository contains the following code:
 To open the demo application using the component, run:
 
 ```bash
-pnpm run start
+pnpm run dev
 ```
 
-To test it in production, use:
+The demo runs on Vite with [`@analogjs/vite-plugin-angular`](https://analogjs.org/docs/packages/vite-plugin-angular/overview), like the Vitest setup. The published package is built with `ng-packagr` (`pnpm run build-package`).
+
+To check the types of the demo application, including its templates, run:
 
 ```bash
-pnpm run start --configuration production
+pnpm run test:check:types
 ```
 
 To run the full automated test suite against the default installed editor version, use:
@@ -169,7 +171,7 @@ To run e2e tests, run:
 pnpm run test:e2e
 ```
 
-Playwright starts the demo app with `pnpm run start` on its own, or reuses one that already runs on port 4200. The tests use the system Chrome, so no browser download is needed.
+Playwright starts the demo app with `pnpm run dev` on its own, or reuses one that already runs on port 5173. The tests use the system Chrome, so no browser download is needed.
 
 To reproduce the `tests_integration` CI job locally, install the `latest` packages first:
 
@@ -179,7 +181,7 @@ pnpm exec vitest run --project integration
 pnpm run test:e2e
 ```
 
-The tests use the `GPL` license key by default. To run them with a commercial license key, set `CKEDITOR_LICENSE_KEY` in the environment, or copy `.env.example` to `.env` (or `.env.local`) and fill it in there. The Vitest setup reads it through Vite, and `pnpm run start` forwards it to `ng serve` for local e2e runs.
+The tests use the `GPL` license key by default. To run them with a commercial license key, set `CKEDITOR_LICENSE_KEY` in the environment, or copy `.env.example` to `.env` (or `.env.local`) and fill it in there. Both the demo application and the Vitest setup read it through Vite.
 
 To run coverage tests, run:
 

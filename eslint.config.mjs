@@ -14,8 +14,7 @@ export default defineConfig( [
 		ignores: [
 			'dist/**',
 			'coverage/**',
-			'release/**',
-			'src/polyfills.ts'
+			'release/**'
 		]
 	},
 	{
@@ -66,8 +65,8 @@ export default defineConfig( [
 		}
 	},
 	{
-		// Disable license header requirement for the entire `src` directory, except the `src/ckeditor` subdirectory.
-		files: [ 'src/**/*' ],
+		// Disable license header requirement for the demos and the entire `src` directory, except the `src/ckeditor` subdirectory.
+		files: [ 'demos/**/*', 'src/**/*' ],
 		ignores: [ 'src/ckeditor/**/*' ],
 		rules: {
 			'ckeditor5-rules/license-header': 'off'

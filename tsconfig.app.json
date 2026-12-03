@@ -5,8 +5,7 @@
     "types": []
   },
   "files": [
-    "src/main.ts",
-    "src/polyfills.ts"
+    "demos/main.ts"
   ],
   "include": [
     "src/**/*.d.ts"
