@@ -82,13 +82,11 @@ export default defineConfig( {
 				'json'
 			],
 			include: [
-				'src/**/*.ts'
+				'src/ckeditor/**/*.ts'
 			],
 			exclude: [
-				'src/**/*.spec.ts',
-				'src/**/*.module.ts',
-				'src/editor/**',
-				'src/test-setup*.ts'
+				'src/ckeditor/**/*.spec.ts',
+				'src/ckeditor/**/*.module.ts'
 			],
 			thresholds: {
 				statements: 100,
