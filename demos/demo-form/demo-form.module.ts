@@ -1,6 +1,5 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { CKEditorModule } from 'src/ckeditor';
@@ -14,7 +13,6 @@ import { DemoFormComponent } from './demo-form.component';
 	imports: [
 		FormsModule,
 		ReactiveFormsModule,
-		CommonModule,
 		CKEditorModule,
 		CKEditorStylesModule,
 		RouterModule.forChild( [
