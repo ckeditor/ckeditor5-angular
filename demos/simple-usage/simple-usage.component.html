@@ -20,25 +20,28 @@
 </p>
 
 <h3>Classic build</h3>
-<ckeditor
-	*ngIf="isEditorVisible()"
-	[data]="editorData"
-	[editor]="Editor"
-	[config]="editorConfig()"
-	[disabled]="isDisabled()"
-	id="classic-editor"
-	name="classic-editor"
+@if ( isEditorVisible() ) {
+	<ckeditor
+		[data]="editorData"
+		[editor]="Editor"
+		[config]="editorConfig()"
+		[disabled]="isDisabled()"
+		id="classic-editor"
+		name="classic-editor"
 
-	(ready)="onReady()"
-	(change)="onChange()"
-	(focus)="onFocus()"
-	(error)="onError()"
-	(blur)="onBlur()">
-</ckeditor>
+		(ready)="onReady()"
+		(change)="onChange()"
+		(focus)="onFocus()"
+		(error)="onError()"
+		(blur)="onBlur()">
+	</ckeditor>
+}
 
 <h4>Component events:</h4>
 <ul>
-	<li *ngFor="let eventInfo of componentEvents">
-		<span>{{ eventInfo }}</span>
-	</li>
+	@for ( eventInfo of componentEvents; track $index ) {
+		<li>
+			<span>{{ eventInfo }}</span>
+		</li>
+	}
 </ul>
