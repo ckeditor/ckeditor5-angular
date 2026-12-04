@@ -59,6 +59,7 @@
     "minimist": "^1.2.8",
     "ng-packagr": "^21.2.7",
     "playwright": "^1.63.0",
+    "terser": "5.51.4",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.32.0",
     "upath": "^2.0.1",
