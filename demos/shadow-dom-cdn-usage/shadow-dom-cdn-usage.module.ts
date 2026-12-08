@@ -1,6 +1,5 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { CommonModule } from '@angular/common';
 import { CKEditorModule } from 'src/ckeditor';
 
 import { ShadowRootHostModule } from '../shared/shadow-root-host.module';
@@ -12,7 +11,6 @@ import { ShadowDomCdnUsageComponent } from './shadow-dom-cdn-usage.component';
 		ShadowDomCdnUsageComponent
 	],
 	imports: [
-		CommonModule,
 		CKEditorModule,
 		ShadowRootHostModule,
 		ShadowRootModeSelectModule,
