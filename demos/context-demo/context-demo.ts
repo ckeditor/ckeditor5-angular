@@ -31,7 +31,9 @@ export class ContextDemoComponent {
 		};
 
 		AngularEditor.Context.create( this.contextConfig )
-			.then( () => {
+			.then( context => {
+				this.context = context;
+
 				this.config = {
 					context: this.context,
 					collaboration: {
@@ -41,5 +43,9 @@ export class ContextDemoComponent {
 
 				this.ready = true;
 			} );
+	}
+
+	public async ngOnDestroy(): Promise<void> {
+		await this.context?.destroy();
 	}
 }
