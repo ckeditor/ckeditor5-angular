@@ -5,6 +5,7 @@ import { AngularEditor } from 'src/editor/editor';
 type Mode = 'single' | 'two' | 'context';
 
 type DemoEditor = {
+	id: number;
 	name: string;
 	data: string;
 	instance?: AngularEditor;
@@ -135,13 +136,15 @@ export class ErrorHandlingDemoComponent {
 	}
 }
 
+let nextEditorId = 0;
+
 function createEditors( mode: Mode ): Array<DemoEditor> {
 	const editors: Array<DemoEditor> = [
-		{ name: 'Editor 1', data: 'Type something here, then break it and see that this stays.' }
+		{ id: nextEditorId++, name: 'Editor 1', data: 'Type something here, then break it and see that this stays.' }
 	];
 
 	if ( mode !== 'single' ) {
-		editors.push( { name: 'Editor 2', data: 'And something else here.' } );
+		editors.push( { id: nextEditorId++, name: 'Editor 2', data: 'And something else here.' } );
 	}
 
 	return editors;
