@@ -18,6 +18,8 @@ export class ContextDemoComponent {
 	public config: any;
 	public ready = false;
 
+	private isDestroyed = false;
+
 	public onReady( editor: AngularEditor ): void {
 		console.log( editor );
 	}
@@ -32,6 +34,12 @@ export class ContextDemoComponent {
 
 		AngularEditor.Context.create( this.contextConfig )
 			.then( context => {
+				// The demo went away while the context was being created. Nobody is going to use it,
+				// so it has to go here.
+				if ( this.isDestroyed ) {
+					return context.destroy();
+				}
+
 				this.context = context;
 
 				this.config = {
@@ -46,6 +54,8 @@ export class ContextDemoComponent {
 	}
 
 	public async ngOnDestroy(): Promise<void> {
+		this.isDestroyed = true;
+
 		await this.context?.destroy();
 	}
 }
