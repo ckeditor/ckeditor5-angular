@@ -25,8 +25,12 @@
 		name="description">
 	</ckeditor>
 
-	<p *ngIf="description && description.dirty" class="alert">Description is "dirty".</p>
-	<p *ngIf="description && description.touched" class="alert">Description has been "touched".</p>
+	@if ( description && description.dirty ) {
+		<p class="alert">Description is "dirty".</p>
+	}
+	@if ( description && description.touched ) {
+		<p class="alert">Description has been "touched".</p>
+	}
 
 	<p>
 		<button type="button" id="toggleBinding" (click)="toggleDisableTwoWayDataBinding()">{{ shouldDisableTwoWayDataBinding ? 'Enable' : 'Disable' }} two-way data binding</button>
