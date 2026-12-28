@@ -5,8 +5,13 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
+  css-what@^7: ^8.1.0
+  es-toolkit@1.52.0: ^1.53.1
   glob@^13: ^14.0.3
   minimatch@^10: ^11.0.3
+  pacote@^21>@npmcli/run-script@^10: ^11.0.1
+  pacote@^21>tar@^7: ^8.2.1
+  protobufjs@^7: ^7.6.6
   ws@^8: ^8.20.1
 
 importers:
@@ -1131,10 +1136,6 @@ packages:
       '@types/node':
         optional: true
 
-  '@isaacs/fs-minipass@4.0.1':
-    resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
-    engines: {node: '>=18.0.0'}
-
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
@@ -1408,18 +1409,30 @@ packages:
     resolution: {integrity: sha512-oeolHDjExNAJAnlYP2qzNjMX/Xi9bmu78C9dIGr4xjobrSKbuMYCph8lTzn4vnW3NjIqVmw/f8BCfouqyJXlRg==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
+  '@npmcli/git@8.0.0':
+    resolution: {integrity: sha512-5P1oo+TbxZNAiiMBtpzHA8QyEGh5D69LYLexNWJEDXLdxnAZvT/SLitGJBXxjtCE4ftAcFOS/Tu2185MeIjooQ==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
   '@npmcli/installed-package-contents@4.0.0':
     resolution: {integrity: sha512-yNyAdkBxB72gtZ4GrwXCM0ZUedo9nIbOMKfGjt6Cu6DXf0p8y1PViZAKDC8q8kv/fufx0WTjRBdSlyrvnP7hmA==}
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
 
-  '@npmcli/node-gyp@5.0.0':
-    resolution: {integrity: sha512-uuG5HZFXLfyFKqg8QypsmgLQW7smiRjVc45bqD/ofZZcR/uxEjgQU8qDPv0s9TEeMUiAAU/GC5bR6++UdTirIQ==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  '@npmcli/node-gyp@6.0.0':
+    resolution: {integrity: sha512-MFakpea4pcZNlHSTbMi15HK8RY8zl2UpgDtxhZCWOer+KRN3x7HFIMk/fKpOMgR55L4LIcA2qn8IHeyABhIFtw==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@npmcli/package-json@7.0.5':
     resolution: {integrity: sha512-iVuTlG3ORq2iaVa1IWUxAO/jIp77tUKBhoMjuzYW2kL4MLN1bi/ofqkZ7D7OOwh8coAx1/S2ge0rMdGv8sLSOQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  '@npmcli/package-json@8.0.1':
+    resolution: {integrity: sha512-pm/9c8qwjdV+FnApJDa7ZF6BLtXg+fJ3MrB2eUePCKg2gOqpzLQt4XyDuBL+fZ01zgdJJ8q2il+9+h5YW8svFg==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
+  '@npmcli/promise-spawn@10.0.2':
+    resolution: {integrity: sha512-fDvd0c/hc1EG7bKmKlCYSjnLnZCONg5m425oR/suBOs/jVCpoKj3K2sCdCCw6VNJkWM6bnlPFZ9xfNB+5yLn2Q==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@npmcli/promise-spawn@9.0.1':
     resolution: {integrity: sha512-OLUaoqBuyxeTqUvjA3FZFiXUfYC1alp3Sa99gW3EUDz3tZ3CbXDdcZ7qWKBzicrJleIgucoWamWH1saAmH/l2Q==}
@@ -1429,9 +1442,9 @@ packages:
     resolution: {integrity: sha512-gOBg5YHMfZy+TfHArfVogwgfBeQnKbbGo3pSUyK/gSI0AVu+pEiDVcKlQb0D8Mg1LNRZILZ6XG8I5dJ4KuAd9Q==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  '@npmcli/run-script@10.0.4':
-    resolution: {integrity: sha512-mGUWr1uMnf0le2TwfOZY4SFxZGXGfm4Jtay/nwAa2FLNAKXUoUwaGwBMNH36UHPtinWfTSJ3nqFQr0091CxVGg==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  '@npmcli/run-script@11.0.1':
+    resolution: {integrity: sha512-8A6ICbU8FBUd5a1jPlCozJj5HDF3MaYUbIIM0K57QcKaZcK/9vTuYf+ME+ThzaMO5XAxhvrAQRO4zL+/fEt98A==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -2386,9 +2399,9 @@ packages:
   '@vitest/utils@5.0.5':
     resolution: {integrity: sha512-/rBu7gzLDQI/SC79Tn98b5DwOgaHU/Gt4I9OVeP3YofzNaYtbImRCOJQmT1S6vOJg9gEIlWC+r3QxKkjuSa1nQ==}
 
-  abbrev@4.0.0:
-    resolution: {integrity: sha512-a1wflyaL0tHtJSmLSOVybYhy22vRih4eduhhrkcjgrWGnRfrZtovJ2FRjxuTtkkj47O/baf0R86QU5OuYpz8fA==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  abbrev@5.0.0:
+    resolution: {integrity: sha512-/XrFJgzQQQHpti1raDJC6m4ws6aNktmjBlhk8Fdlk7LwCEuDoieEJJY9OFHjfiFJFFRM2tK+Ky/IsfbbmlMu1w==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -2569,10 +2582,6 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  chownr@3.0.0:
-    resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
-    engines: {node: '>=18'}
-
   ckeditor5-premium-features@49.0.0:
     resolution: {integrity: sha512-syN5PTZvTbQ5fTfB8EIoYMeKZZpJzH1F1xsd3rHyie/wQO2VPu76nZob19YgK+dXfLJrdk0g1ofMVn0tU8Te2w==}
     peerDependencies:
@@ -2691,20 +2700,12 @@ packages:
   css-select@6.0.0:
     resolution: {integrity: sha512-rZZVSLle8v0+EY8QAkDWrKhpgt6SA5OtHsgBnsj6ZaLb5dmDVOWUDtQitd9ydxxvEjhewNudS6eTVU7uOyzvXw==}
 
-  css-what@7.0.0:
-    resolution: {integrity: sha512-wD5oz5xibMOPHzy13CyGmogB3phdvcDaB5t0W/Nr5Z2O/agcB8YwOz6e2Lsp10pNDzBoDO9nVa3RGs/2BttpHQ==}
-    engines: {node: '>= 6'}
+  css-what@8.1.0:
+    resolution: {integrity: sha512-P7VMq265N8+Qgb8o6dPpyGgq4oPa8kLaLKOadQva5Tk+JwPALXRh9TIqN3U4moxXJIUFrMFbgqg9D54FuWpGgQ==}
+    engines: {node: '>=20.19.0'}
 
   date-fns@4.4.0:
     resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
-
-  debug@2.6.9:
-    resolution: {integrity: sha512-bC7ElrdJaJnPbAP+1EotYvqZsb3ecl5wi6Bfi6BJTUcNowp6cvspg0jXznRTKDjm/E7AdgFBVeAPVMNcKGsHMA==}
-    peerDependencies:
-      supports-color: '*'
-    peerDependenciesMeta:
-      supports-color:
-        optional: true
 
   debug@3.2.7:
     resolution: {integrity: sha512-CFjzYYAi4ThfiQvizrFQevTTXHtnCqWfe7x1AhgEscTz6ZbLbfoLRLPugTQyBth6f8ZERVUSyWHFD/7Wu4t1XQ==}
@@ -2860,8 +2861,8 @@ packages:
     resolution: {integrity: sha512-j6vWzfrGVfyXxge+O0x5sh6cvxAog0a/4Rdd2K36zCMV5eJ+/+tOAngRO8cODMNWbVRdVlmGZQL2YS3yR8bIUA==}
     engines: {node: '>= 0.4'}
 
-  es-toolkit@1.52.0:
-    resolution: {integrity: sha512-XTNEJQh1tY1ZJVcf6ayP/2n4ZPyaHlW2FWs7xvw5ddPuhUVjLD3olQVQS7kf58JbAB48iL0uL/jerTrjtV3lDA==}
+  es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
 
   es6-error@4.1.1:
     resolution: {integrity: sha512-Um/+FxMr9CISWh0bi5Zv0iOD+4cFh5qLeks1qhAopKVAJw3drgKbKySikp7wGhDL0HPeaja0P5ULZrxLkniUVg==}
@@ -3208,6 +3209,10 @@ packages:
   hastscript@9.0.1:
     resolution: {integrity: sha512-g7df9rMFX/SPi34tyGCyUBREQoKkapwdY/T04Qn9TDWfHhAYt4/I0gMVirzK5wEzeUqIjEB+LXC/ypb7Aqno5w==}
 
+  hosted-git-info@10.1.1:
+    resolution: {integrity: sha512-DeOnSPAvOndYKfw075gt8yZzQ7S2hNztw34zBTfhIzLhmBTswIBg5/y+pqu/VD5cYWm5goAFTusDmUEmKZ0PEQ==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
   hosted-git-info@9.0.3:
     resolution: {integrity: sha512-Hc+ghLoSt6QaYZUv0WBiIvmMDZuZZ7oaDvdH8MbfOO4lOsxdXLEvuC6ePoGs9H1X9oCLyq6+NVN0MKqD+ydxyg==}
     engines: {node: ^20.17.0 || >=22.9.0}
@@ -3293,6 +3298,10 @@ packages:
   ini@6.0.0:
     resolution: {integrity: sha512-IBTdIkzZNOpqm7q3dRqJvMaldXjDHWkEDfrwGEQTs5eaQMWV+djAhR+wahyNNMAa+qpbDUhBMVt4ZKNwpPm7xQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  ini@7.0.0:
+    resolution: {integrity: sha512-ifK0CgjALofS5bkrcTy4RaQ9Vx2Knf/eLeIO+NaswQEpH1UblrtTSCIvN71qQDMq0PeQ/SSPojvEJp9vvvfr+w==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   injection-js@2.6.1:
     resolution: {integrity: sha512-dbR5bdhi7TWDoCye9cByZqeg/gAfamm8Vu3G1KZOTYkOif8WkuM8CD0oeDPtZYMzT5YH76JAFB7bkmyY9OJi2A==}
@@ -3416,6 +3425,10 @@ packages:
   json-parse-even-better-errors@5.0.0:
     resolution: {integrity: sha512-ZF1nxZ28VhQouRWhUcVlUIN3qwSgPuswK05s/HIaoetAoE/9tngVmCHjSxmSQPav1nd+lPtTL0YZ/2AFdR/iYQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  json-parse-even-better-errors@6.0.0:
+    resolution: {integrity: sha512-2/8adwnK1/+Fdjyts4r6wSpfANWw8zdNhU9U/Llk59c6O+DjSisPWPykwoL8gZmocP9Dy64S7oie2g+Mia123A==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   json-schema-traverse@0.4.1:
     resolution: {integrity: sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg==}
@@ -3857,9 +3870,6 @@ packages:
     resolution: {integrity: sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ==}
     engines: {node: '>=10'}
 
-  ms@2.0.0:
-    resolution: {integrity: sha512-Tpp60P6IUJDTuOq/5Z8cdskzJujfwqfOTkrwIwj7IRISpnkJnT6SyJ4PCPnGMoFjC9ddhal5KVIYtAt97ix05A==}
-
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -3909,6 +3919,7 @@ packages:
   ng-packagr@21.2.7:
     resolution: {integrity: sha512-G1LWptU48IbGQcAqW77JfPpGwga5dI+XUOsyBDD1zPuA1QeLqnQTPqV4tSkbL8WZJwwmqgttRrL89DD35p8vuQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
+    deprecated: This package is deprecated. Use the Angular CLI library builder (@angular/build:library) instead.
     hasBin: true
     peerDependencies:
       '@angular/compiler-cli': ^21.0.0 || ^21.2.0-next
@@ -3929,18 +3940,18 @@ packages:
     resolution: {integrity: sha512-s+w+rBWnpTMwSFbaE0UXsRlg7hU4FjekKU4eyAih5T8nJuNZT1nNsskXpxmeqSK9UzkBl6UgRlnKc8hz8IEqOw==}
     hasBin: true
 
-  node-gyp@12.4.0:
-    resolution: {integrity: sha512-OMcPNvqTCFUnNaBlmdgq+lfNqY7gTiSmNRDjY3uAXRyudeKZEZxu3CLtjMQrx4zZxCX2b/mpNqTtwuCJgXhHkw==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  node-gyp@13.2.0:
+    resolution: {integrity: sha512-hRNGzgl+ikdZourc5ci/X+xs4bsIi3XspJtdTTpUDWO4k9S5vJAFh/QH6PffFt229Gyl+YlO+U5pGK4ujkY/GA==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
   node-releases@2.0.56:
     resolution: {integrity: sha512-x0InOIyzgdk+eyaWaRJFH5snEtiImgBgblZ2CyPrLmqqcuMQkEvcDPHbzqbD8eDsSeJbVOjn+crzyzHaM4D+/A==}
     engines: {node: '>=18'}
 
-  nopt@9.0.0:
-    resolution: {integrity: sha512-Zhq3a+yFKrYwSBluL4H9XP3m3y5uvQkB/09CwDruCiRmR/UJYnn9W4R48ry0uGC70aeTPKLynBtscP9efFFcPw==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  nopt@10.0.1:
+    resolution: {integrity: sha512-df3sBr/6ax9hSGuC3CspvLlbnX8cP5L5nZwXF8cGN8l0zSWR6BvzmQ6jPUKjvo6+/xdpkNvEcucBNUdBeeV13g==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
   normalize-path@3.0.0:
@@ -3955,13 +3966,25 @@ packages:
     resolution: {integrity: sha512-ScAUdMpyzkbpxoNekQ3tNRdFI8SJ86wgKZSQZdUxT+bj0wVFpsEMWnkXP0twVe1gJyNF5apBWDJhhIbgrIViRA==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
+  npm-install-checks@9.0.0:
+    resolution: {integrity: sha512-t05Izcgi7p15cpldqoiXYpjzlkTTvBw33sgjmL/JjcvtV0ydbm2O4iEXO8A6smqComu5FAQhUas86HTMQ6Z1Uw==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
   npm-normalize-package-bin@5.0.0:
     resolution: {integrity: sha512-CJi3OS4JLsNMmr2u07OJlhcrPxCeOeP/4xq67aWNai6TNWWbTrlNDgl8NcFKVlcBKp18GPj+EzbNIgrBfZhsag==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
+  npm-normalize-package-bin@6.0.0:
+    resolution: {integrity: sha512-tdt4aFn9QamlhdN3HV2D2ccpBwO5/fyjjbXUxYA6uBjyekMZcZvDq0aSj9t5Jo+tih6AYFnt/cuIRn9013e0Uw==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
   npm-package-arg@13.0.2:
     resolution: {integrity: sha512-IciCE3SY3uE84Ld8WZU23gAPPV9rIYod4F+rc+vJ7h7cwAJt9Vk6TVsK60ry7Uj3SRS3bqRRIGuTp9YVlk6WNA==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  npm-package-arg@14.0.0:
+    resolution: {integrity: sha512-69XQh3k+dtGa1p+7RaR57IuG3rCko96xr/nUfN4yDYBXbTYICiWcOpsFKLN2GtGE9cyIljE+f1exnaYt9MvM+Q==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   npm-packlist@10.0.4:
     resolution: {integrity: sha512-uMW73iajD8hiH4ZBxEV3HC+eTnppIqwakjOYuvgddnalIw2lJguKviK1pcUJDlIWm1wSJkchpDZDSVVsZEYRng==}
@@ -3970,6 +3993,10 @@ packages:
   npm-pick-manifest@11.0.3:
     resolution: {integrity: sha512-buzyCfeoGY/PxKqmBqn1IUJrZnUi1VVJTdSSRPGI60tJdUhUoSQFhs0zycJokDdOznQentgrpf8LayEHyyYlqQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  npm-pick-manifest@12.0.0:
+    resolution: {integrity: sha512-8Fs3YLrnNOhrCdPNZy18MzNgVC58LTDAFzq1FdZO/p3BHeCC/coz+t4F5Pxabys8HJpyTUorMea26GkXsb4J/Q==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   npm-registry-fetch@19.1.1:
     resolution: {integrity: sha512-TakBap6OM1w0H73VZVDf44iFXsOS3h+L4wVMXmbWOQroZgFhMch0juN6XSzBNlD965yIKvWg2dfu7NSiaYLxtw==}
@@ -4142,18 +4169,22 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  probe-image-size@7.4.0:
-    resolution: {integrity: sha512-cdEprVtZxV+awMde9X+4jILBFYh4CARxVrQaMl4wY4YcPWbul9jntXrIW95NInBDyJwcVUP3U0T6yukN8rMBaQ==}
+  probe-image-size@7.5.0:
+    resolution: {integrity: sha512-ietdx4XPgmnzHRZOq1/KtcnsBkL4bRsBe+Szj5Tuq1/KPqDG42OspG1IhJb7vz6Z9pSzhp0J6UPnw6hujJTWoQ==}
 
   proc-log@6.1.0:
     resolution: {integrity: sha512-iG+GYldRf2BQ0UDUAd6JQ/RwzaQy6mXmsk/IzlYyal4A4SNFw54MeH4/tLkF4I5WoWG9SQwuqWzS99jaFQHBuQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
+  proc-log@7.0.0:
+    resolution: {integrity: sha512-FYgfaA69XZ93zaXLoMNQ+ViDXGGBgR8aLh03txzcFhV+9xOXx7+8DLCULrKKpR9+GsH9ZfHm82aSUPpozX0Ztg==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+
   property-information@7.2.0:
     resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==}
 
-  protobufjs@7.6.5:
-    resolution: {integrity: sha512-/FPD0nUc9jH6rfFjji9IBqOz4pcSE3CsT1m7Ep6Mdb0LxSUMj8hgl6GomOvZzpNpAqqGaXA0P3VSrZLFzIhQrw==}
+  protobufjs@7.6.6:
+    resolution: {integrity: sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==}
     engines: {node: '>=12.0.0'}
 
   prr@1.0.1:
@@ -4449,9 +4480,6 @@ packages:
     resolution: {integrity: sha512-eCPu1qRxPVkl5605OTWF8Wz40b4Mf45NY5LQmVPQ599knfs5QhASUm9GbJ5BDMDOXgrnh0wyEdvzmL//YMlw0A==}
     engines: {node: '>=18'}
 
-  stream-parser@0.3.1:
-    resolution: {integrity: sha512-bJ/HgKq41nlKvlhccD5kaCr/P+Hu0wPNKPJOH7en+YrJu/9EgqUF+88w5Jb6KNcjOFMhfX4B2asfeAtIGuHObQ==}
-
   string-argv@0.3.1:
     resolution: {integrity: sha512-a1uQGz7IyVy9YwhqjZIZu1c8JO8dNIe20xBmSS6qu9kv++k3JGzCVmprbNN5Kn+BgzD5E7YYwg1CcjuJMRNsvg==}
     engines: {node: '>=0.6.19'}
@@ -4501,9 +4529,9 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@7.5.24:
-    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
-    engines: {node: '>=18'}
+  tar@8.2.1:
+    resolution: {integrity: sha512-UEFA/1FvBZJDftJjqng+aNGmjCOno9kKg2dpKeXDFwn08CwPCfkPOsVj1ChABiMDs/BMPvRMo11KAsKAxh+C5A==}
+    engines: {node: '>=22'}
 
   terser@5.51.4:
     resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
@@ -4596,13 +4624,13 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@6.29.1:
-    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
-    engines: {node: '>=18.17'}
-
   undici@7.30.1:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
 
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
@@ -4662,6 +4690,10 @@ packages:
   validate-npm-package-name@7.0.2:
     resolution: {integrity: sha512-hVDIBwsRruT73PbK7uP5ebUt+ezEtCmzZz3F59BSr2F6OVFnJ/6h8liuvdLrQ88Xmnk6/+xGGuq+pG9WwTuy3A==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  validate-npm-package-name@8.0.0:
+    resolution: {integrity: sha512-SCv6OOV6Xj2/3cXy3dGmADluJTNcL3o7hZAglNPTe+WYuEuvxgJzxPrSDLZhF+CwyQOubqgecjMmTJGMVLWjYQ==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   vanilla-colorful@0.7.2:
     resolution: {integrity: sha512-z2YZusTFC6KnLERx1cgoIRX2CjPRP0W75N+3CC6gbvdX5Ch47rZkEMGO2Xnf+IEmi3RiFLxS18gayMA27iU7Kg==}
@@ -4819,6 +4851,11 @@ packages:
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
 
+  which@7.0.0:
+    resolution: {integrity: sha512-RancgH2dmbLdHl6LRhEqvklWMgl/Hdnun0Y90KhBOLkMefg8Qa7/Zel8Sm+8HEcP6DEjzsWzpkuBQEZok58isA==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    hasBin: true
+
   why-is-node-running@3.2.1:
     resolution: {integrity: sha512-Tb2FUhB4vUsGQlfSquQLYkApkuPAFQXGFzxWKHHumVz2dK+X1RUm/HnID4+TfIGYJ1kTcwOaCk/buYCEJr6YjQ==}
     engines: {node: '>=20.11'}
@@ -4868,10 +4905,6 @@ packages:
 
   yallist@4.0.0:
     resolution: {integrity: sha512-3wdGidZyq5PB084XLES5TpOSRA3wjXAlIWMhum2kRcv/41Sn2emQ0dycQW4uZXLejwKvg6EsvbdlVL+FYEct7A==}
-
-  yallist@5.0.0:
-    resolution: {integrity: sha512-YgvUTfwqyc7UXVMrB+SImsVYSmTS8X/tSrtdNZMImM+n7+QTriRXyXim0mBrTXNeqzVF0KWGgHPeiyViFFrNDw==}
-    engines: {node: '>=18'}
 
   yaml@1.10.3:
     resolution: {integrity: sha512-vIYeF1u3CjlhAFekPPAk2h/Kv4T3mAkMox5OymRiJQB0spDP10LHvt+K7G9Ny6NuuMAb25/6n1qyUjAcGNf/AA==}
@@ -5211,7 +5244,7 @@ snapshots:
   '@ckeditor/ckeditor-cloud-services-collaboration@54.2.10(@ckeditor/ckeditor5-utils@49.0.0)(supports-color@7.2.0)':
     dependencies:
       '@ckeditor/ckeditor5-utils': 49.0.0
-      protobufjs: 7.6.5
+      protobufjs: 7.6.6
       socket.io-client: 4.8.3(supports-color@7.2.0)
       socket.io-parser: 4.2.7(supports-color@7.2.0)
       url-parse: 1.5.10
@@ -5262,7 +5295,7 @@ snapshots:
       dom-serializer: 2.0.0
       domhandler: 5.0.3
       domutils: 3.2.2
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
       eventsource-parser: 3.0.2
       htmlparser2: 10.0.0
       morphdom: 2.7.7
@@ -5293,7 +5326,7 @@ snapshots:
       '@ckeditor/ckeditor5-core': 49.0.0
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-basic-styles@49.0.0':
     dependencies:
@@ -5345,7 +5378,7 @@ snapshots:
       '@ckeditor/ckeditor5-upload': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       blurhash: 2.0.5
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-ckfinder@49.0.0':
     dependencies:
@@ -5364,7 +5397,7 @@ snapshots:
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-cloud-services@49.0.0':
     dependencies:
@@ -5415,14 +5448,14 @@ snapshots:
       '@ckeditor/ckeditor5-undo': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-core@49.0.0':
     dependencies:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-dev-bump-year@65.1.1':
     dependencies:
@@ -5489,7 +5522,7 @@ snapshots:
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-easy-image@49.0.0':
     dependencies:
@@ -5505,7 +5538,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-editor-classic@49.0.0':
     dependencies:
@@ -5513,7 +5546,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-editor-decoupled@49.0.0':
     dependencies:
@@ -5521,7 +5554,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-editor-inline@49.0.0':
     dependencies:
@@ -5529,7 +5562,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-editor-multi-root@49.0.0':
     dependencies:
@@ -5537,7 +5570,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-email@49.0.0':
     dependencies:
@@ -5558,13 +5591,13 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
       fuzzysort: 3.1.0
 
   '@ckeditor/ckeditor5-engine@49.0.0':
     dependencies:
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-enter@49.0.0':
     dependencies:
@@ -5597,7 +5630,7 @@ snapshots:
       '@ckeditor/ckeditor5-merge-fields': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-export-word@49.0.0':
     dependencies:
@@ -5610,7 +5643,7 @@ snapshots:
       '@ckeditor/ckeditor5-track-changes': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-find-and-replace@49.0.0':
     dependencies:
@@ -5619,7 +5652,7 @@ snapshots:
       '@ckeditor/ckeditor5-icons': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-font@49.0.0':
     dependencies:
@@ -5707,7 +5740,7 @@ snapshots:
       '@ckeditor/ckeditor5-table': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-icons@49.0.0': {}
 
@@ -5723,7 +5756,7 @@ snapshots:
       '@ckeditor/ckeditor5-upload': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-import-word@49.0.0':
     dependencies:
@@ -5778,7 +5811,7 @@ snapshots:
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-list-multi-level@49.0.0':
     dependencies:
@@ -5801,7 +5834,7 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-markdown-gfm@49.0.0(supports-color@7.2.0)':
     dependencies:
@@ -5843,7 +5876,7 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-merge-fields@49.0.0':
     dependencies:
@@ -5855,7 +5888,7 @@ snapshots:
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-minimap@49.0.0':
     dependencies:
@@ -5867,8 +5900,8 @@ snapshots:
   '@ckeditor/ckeditor5-operations-compressor@49.0.0':
     dependencies:
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
-      protobufjs: 7.6.5
+      es-toolkit: 1.54.0
+      protobufjs: 7.6.6
 
   '@ckeditor/ckeditor5-page-break@49.0.0':
     dependencies:
@@ -5886,7 +5919,7 @@ snapshots:
       '@ckeditor/ckeditor5-icons': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-paragraph@49.0.0':
     dependencies:
@@ -5925,7 +5958,7 @@ snapshots:
       '@ckeditor/ckeditor5-track-changes': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -5961,7 +5994,7 @@ snapshots:
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
       '@types/luxon': 3.6.2
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
       luxon: 3.6.1
 
   '@ckeditor/ckeditor5-select-all@49.0.0':
@@ -6032,7 +6065,7 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-table@49.0.0':
     dependencies:
@@ -6045,7 +6078,7 @@ snapshots:
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
       '@ckeditor/ckeditor5-widget': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-template@49.0.0':
     dependencies:
@@ -6081,14 +6114,14 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-typing@49.0.0':
     dependencies:
       '@ckeditor/ckeditor5-core': 49.0.0
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-ui@49.0.0':
     dependencies:
@@ -6100,7 +6133,7 @@ snapshots:
       '@types/color-convert': 2.0.4
       color-convert: 3.1.0
       color-parse: 2.0.2
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
       vanilla-colorful: 0.7.2
 
   '@ckeditor/ckeditor5-undo@49.0.0':
@@ -6134,7 +6167,7 @@ snapshots:
   '@ckeditor/ckeditor5-utils@49.0.0':
     dependencies:
       '@ckeditor/ckeditor5-ui': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-widget@49.0.0':
     dependencies:
@@ -6145,7 +6178,7 @@ snapshots:
       '@ckeditor/ckeditor5-typing': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@ckeditor/ckeditor5-word-count@49.0.0':
     dependencies:
@@ -6153,7 +6186,7 @@ snapshots:
       '@ckeditor/ckeditor5-engine': 49.0.0
       '@ckeditor/ckeditor5-ui': 49.0.0
       '@ckeditor/ckeditor5-utils': 49.0.0
-      es-toolkit: 1.52.0
+      es-toolkit: 1.54.0
 
   '@codemirror/autocomplete@6.20.3':
     dependencies:
@@ -6561,10 +6594,6 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.5
 
-  '@isaacs/fs-minipass@4.0.1':
-    dependencies:
-      minipass: 7.1.3
-
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@istanbuljs/schema@0.1.6': {}
@@ -6801,12 +6830,23 @@ snapshots:
       semver: 7.8.4
       which: 6.0.1
 
+  '@npmcli/git@8.0.0':
+    dependencies:
+      '@gar/promise-retry': 1.0.3
+      '@npmcli/promise-spawn': 10.0.2
+      ini: 7.0.0
+      lru-cache: 11.5.1
+      npm-pick-manifest: 12.0.0
+      proc-log: 7.0.0
+      semver: 7.8.4
+      which: 7.0.0
+
   '@npmcli/installed-package-contents@4.0.0':
     dependencies:
       npm-bundled: 5.0.0
       npm-normalize-package-bin: 5.0.0
 
-  '@npmcli/node-gyp@5.0.0': {}
+  '@npmcli/node-gyp@6.0.0': {}
 
   '@npmcli/package-json@7.0.5':
     dependencies:
@@ -6818,19 +6858,33 @@ snapshots:
       semver: 7.8.4
       spdx-expression-parse: 4.0.0
 
+  '@npmcli/package-json@8.0.1':
+    dependencies:
+      '@npmcli/git': 8.0.0
+      glob: 14.0.7
+      hosted-git-info: 10.1.1
+      json-parse-even-better-errors: 6.0.0
+      proc-log: 7.0.0
+      semver: 7.8.4
+      spdx-expression-parse: 4.0.0
+
+  '@npmcli/promise-spawn@10.0.2':
+    dependencies:
+      which: 7.0.0
+
   '@npmcli/promise-spawn@9.0.1':
     dependencies:
       which: 6.0.1
 
   '@npmcli/redact@4.0.0': {}
 
-  '@npmcli/run-script@10.0.4':
+  '@npmcli/run-script@11.0.1':
     dependencies:
-      '@npmcli/node-gyp': 5.0.0
-      '@npmcli/package-json': 7.0.5
-      '@npmcli/promise-spawn': 9.0.1
-      node-gyp: 12.4.0
-      proc-log: 6.1.0
+      '@npmcli/node-gyp': 6.0.0
+      '@npmcli/package-json': 8.0.1
+      '@npmcli/promise-spawn': 10.0.2
+      node-gyp: 13.2.0
+      proc-log: 7.0.0
 
   '@octokit/auth-token@6.0.0': {}
 
@@ -7645,7 +7699,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  abbrev@4.0.0: {}
+  abbrev@5.0.0: {}
 
   acorn-jsx@5.3.2(acorn@8.17.0):
     dependencies:
@@ -7728,7 +7782,7 @@ snapshots:
   beasties@0.4.1:
     dependencies:
       css-select: 6.0.0
-      css-what: 7.0.0
+      css-what: 8.1.0
       dom-serializer: 2.0.0
       domhandler: 5.0.3
       htmlparser2: 10.1.0
@@ -7813,8 +7867,6 @@ snapshots:
   chokidar@5.0.0:
     dependencies:
       readdirp: 5.0.0
-
-  chownr@3.0.0: {}
 
   ckeditor5-premium-features@49.0.0(ckeditor5@49.0.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
@@ -8011,21 +8063,14 @@ snapshots:
   css-select@6.0.0:
     dependencies:
       boolbase: 1.0.0
-      css-what: 7.0.0
+      css-what: 8.1.0
       domhandler: 5.0.3
       domutils: 3.2.2
       nth-check: 2.1.1
 
-  css-what@7.0.0: {}
+  css-what@8.1.0: {}
 
   date-fns@4.4.0: {}
-
-  debug@2.6.9(supports-color@7.2.0):
-    dependencies:
-      ms: 2.0.0
-    optionalDependencies:
-      supports-color: 7.2.0
-    optional: true
 
   debug@3.2.7(supports-color@7.2.0):
     dependencies:
@@ -8172,7 +8217,7 @@ snapshots:
       has-tostringtag: 1.0.2
       hasown: 2.0.4
 
-  es-toolkit@1.52.0: {}
+  es-toolkit@1.54.0: {}
 
   es6-error@4.1.1: {}
 
@@ -8641,6 +8686,10 @@ snapshots:
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
 
+  hosted-git-info@10.1.1:
+    dependencies:
+      lru-cache: 11.5.1
+
   hosted-git-info@9.0.3:
     dependencies:
       lru-cache: 11.5.1
@@ -8721,6 +8770,8 @@ snapshots:
   inherits@2.0.4: {}
 
   ini@6.0.0: {}
+
+  ini@7.0.0: {}
 
   injection-js@2.6.1:
     dependencies:
@@ -8811,6 +8862,8 @@ snapshots:
 
   json-parse-even-better-errors@5.0.0: {}
 
+  json-parse-even-better-errors@6.0.0: {}
+
   json-schema-traverse@0.4.1: {}
 
   json-schema-traverse@1.0.0: {}
@@ -8851,7 +8904,7 @@ snapshots:
       make-dir: 5.1.0
       mime: 1.6.0
       needle: 3.5.0
-      probe-image-size: 7.4.0(supports-color@7.2.0)
+      probe-image-size: 7.5.0(supports-color@7.2.0)
       source-map: 0.6.1
     transitivePeerDependencies:
       - supports-color
@@ -9479,9 +9532,6 @@ snapshots:
 
   mrmime@2.0.1: {}
 
-  ms@2.0.0:
-    optional: true
-
   ms@2.1.3: {}
 
   msgpackr-extract@3.0.4:
@@ -9571,24 +9621,24 @@ snapshots:
       detect-libc: 2.1.2
     optional: true
 
-  node-gyp@12.4.0:
+  node-gyp@13.2.0:
     dependencies:
       env-paths: 2.2.1
       exponential-backoff: 3.1.3
       graceful-fs: 4.2.11
-      nopt: 9.0.0
-      proc-log: 6.1.0
+      nopt: 10.0.1
+      proc-log: 7.0.0
       semver: 7.8.4
-      tar: 7.5.24
+      tar: 8.2.1
       tinyglobby: 0.2.17
-      undici: 6.29.1
-      which: 6.0.1
+      undici: 8.14.1
+      which: 7.0.0
 
   node-releases@2.0.56: {}
 
-  nopt@9.0.0:
+  nopt@10.0.1:
     dependencies:
-      abbrev: 4.0.0
+      abbrev: 5.0.0
 
   normalize-path@3.0.0: {}
 
@@ -9600,7 +9650,13 @@ snapshots:
     dependencies:
       semver: 7.8.4
 
+  npm-install-checks@9.0.0:
+    dependencies:
+      semver: 7.8.4
+
   npm-normalize-package-bin@5.0.0: {}
+
+  npm-normalize-package-bin@6.0.0: {}
 
   npm-package-arg@13.0.2:
     dependencies:
@@ -9608,6 +9664,13 @@ snapshots:
       proc-log: 6.1.0
       semver: 7.8.4
       validate-npm-package-name: 7.0.2
+
+  npm-package-arg@14.0.0:
+    dependencies:
+      hosted-git-info: 10.1.1
+      proc-log: 7.0.0
+      semver: 7.8.4
+      validate-npm-package-name: 8.0.0
 
   npm-packlist@10.0.4:
     dependencies:
@@ -9619,6 +9682,13 @@ snapshots:
       npm-install-checks: 8.0.0
       npm-normalize-package-bin: 5.0.0
       npm-package-arg: 13.0.2
+      semver: 7.8.4
+
+  npm-pick-manifest@12.0.0:
+    dependencies:
+      npm-install-checks: 9.0.0
+      npm-normalize-package-bin: 6.0.0
+      npm-package-arg: 14.0.0
       semver: 7.8.4
 
   npm-registry-fetch@19.1.1(supports-color@7.2.0):
@@ -9743,7 +9813,7 @@ snapshots:
       '@npmcli/installed-package-contents': 4.0.0
       '@npmcli/package-json': 7.0.5
       '@npmcli/promise-spawn': 9.0.1
-      '@npmcli/run-script': 10.0.4
+      '@npmcli/run-script': 11.0.1
       cacache: 20.0.4
       fs-minipass: 3.0.3
       minipass: 7.1.3
@@ -9754,7 +9824,7 @@ snapshots:
       proc-log: 6.1.0
       sigstore: 4.1.1(supports-color@7.2.0)
       ssri: 13.0.1
-      tar: 7.5.24
+      tar: 8.2.1
     transitivePeerDependencies:
       - supports-color
 
@@ -9840,20 +9910,21 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  probe-image-size@7.4.0(supports-color@7.2.0):
+  probe-image-size@7.5.0(supports-color@7.2.0):
     dependencies:
       lodash.merge: 4.6.2
       needle: 2.9.1(supports-color@7.2.0)
-      stream-parser: 0.3.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
   proc-log@6.1.0: {}
 
+  proc-log@7.0.0: {}
+
   property-information@7.2.0: {}
 
-  protobufjs@7.6.5:
+  protobufjs@7.6.6:
     dependencies:
       '@protobufjs/aspromise': 1.1.2
       '@protobufjs/base64': 1.1.2
@@ -10266,13 +10337,6 @@ snapshots:
 
   stdin-discarder@0.3.2: {}
 
-  stream-parser@0.3.1(supports-color@7.2.0):
-    dependencies:
-      debug: 2.6.9(supports-color@7.2.0)
-    transitivePeerDependencies:
-      - supports-color
-    optional: true
-
   string-argv@0.3.1: {}
 
   string-width@4.2.3:
@@ -10325,13 +10389,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@7.5.24:
-    dependencies:
-      '@isaacs/fs-minipass': 4.0.1
-      chownr: 3.0.0
-      minipass: 7.1.3
-      minizlib: 3.1.0
-      yallist: 5.0.0
+  tar@8.2.1: {}
 
   terser@5.51.4:
     dependencies:
@@ -10413,9 +10471,9 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@6.29.1: {}
-
   undici@7.30.1: {}
+
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
@@ -10483,6 +10541,8 @@ snapshots:
   validate-npm-package-name@6.0.2: {}
 
   validate-npm-package-name@7.0.2: {}
+
+  validate-npm-package-name@8.0.0: {}
 
   vanilla-colorful@0.7.2: {}
 
@@ -10576,6 +10636,10 @@ snapshots:
     dependencies:
       isexe: 4.0.0
 
+  which@7.0.0:
+    dependencies:
+      isexe: 4.0.0
+
   why-is-node-running@3.2.1: {}
 
   word-wrap@1.2.5: {}
@@ -10609,8 +10673,6 @@ snapshots:
   yallist@3.1.1: {}
 
   yallist@4.0.0: {}
-
-  yallist@5.0.0: {}
 
   yaml@1.10.3: {}
 
